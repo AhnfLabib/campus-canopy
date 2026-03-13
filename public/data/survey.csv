@@ -1,0 +1,41 @@
+GPS_Unit,New_WP,Location,Tag_Number,Species,Scientific_Name,Native,Size,DBH(m),Forked,Trunk_Number,Condition,Circumference(m)
+B5,69,Olin,,White fir,Abies concolor,no,L,0.299211293,no,1,good,0.94
+B5,71,Olin,,Concolor fir,Abies concolor,no,M,0.2435070629,yes,2,good,0.765
+B4,125,South Quad,,Paperbark Maple,Acer griseum,no,S,0.05411268065,no,1,good,0.17
+B4,126,South Quad,,Paperbark Maple,Acer griseum,no,S,0.05729577951,no,1,good,0.18
+B4,127,South Quad,,Paperbark Maple,Acer griseum,no,S,0.03087605896,no,1,good,0.097
+B4,128,South Quad,,Paperbark Maple,Acer griseum,no,S,0.02673803044,no,1,good,0.084
+B5,235,Ubben,,Boxelder maple,Acer negundo,yes,L,0.4997465213,no,1,good,1.57
+B4,290,academic/ Roy,,Norway Maple,Acer platanoides,no,L,0.3348620003,no,1,good,1.052
+B4,291,Academic Quad,,Norway Maple,Acer platanoides,no,L,0.3068507303,no,1,good,0.964
+B4,292,Academic Quad,,Norway Maple,Acer platanoides,no,L,0.2966648139,no,1,good,0.932
+B4,293,Academic Quad,,Norway Maple,Acer platanoides,no,L,0.2470084717,no,1,good,0.776
+B4,294,Academic Quad,,Norway Maple,Acer platanoides,no,L,0.3138535478,no,1,good,0.986
+B4,302,Academic Quad,,Norway Maple,Acer platanoides,no,L,0.2976197436,no,1,good,0.935
+B4,306,Academic Quad,,Norway Maple,Acer platanoides,no,L,0.2855239679,no,1,good,0.897
+B4,307,Academic Quad,,Norway Maple,Acer platanoides,no,L,0.2801126998,no,1,good,0.88
+B4,308,Academic Quad,,Norway Maple,Acer platanoides,no,L,0.2622873462,no,1,good,0.824
+B4,326,Academic Quad,,Norway Maple,Acer platanoides,no,L,0.3444112969,no,1,good,1.082
+B4,334,Academic Quad,,Norway Maple,Acer platanoides,no,L,0.304845378,no,1,good,0.9577
+B4,374,Peeler,,Norway Maple,Acer platanoides,no,L,0.3055774907,no,1,good,0.96
+B4,375,Peeler,,Norway Maple,Acer platanoides,no,L,0.3326338311,no,1,good,1.045
+B4,376,Peeler,,Norway Maple,Acer platanoides,no,L,0.3151267873,no,1,good,0.99
+B4,377,Peeler,,Norway Maple,Acer platanoides,no,L,0.3093972094,no,1,good,0.972
+B4,378,Peeler,,Norway Maple,Acer platanoides,no,L,0.3332704508,no,1,good,1.047
+B4,350,Addministration,,Norway Spruce,Acer platanoides,no,L,0.3651014395,no,1,good,1.147
+B4,303,Academic Quad,,Norway Maple,Acer platanoides,no,M,0.248918331,no,1,good,0.782
+B4,304,Academic Quad,,Norway Maple,Acer platanoides,no,M,0.204036637,no,1,good,0.641
+B4,305,Academic Quad,,Norway Maple,Acer platanoides,no,M,0.2174056523,no,1,good,0.683
+B4,364,CDI,,Crimson King Maple,Acer platanoides,no,S,0.05697746963,no,1,good,0.179
+B4,6,Julian,,Red Maple,Acer rubrum,yes,L,0.3087605896,no,1,good,0.97
+B4,7,Julian,,Red Maple,Acer rubrum,yes,L,0.2928450953,no,1,good,0.92
+B4,40,Julian,,Red Maple,Acer rubrum,yes,L,0.2794760801,no,1,good,0.878
+B4,69,Julian,,Red Maple,Acer rubrum,yes,L,0.3864282018,no,1,good,1.214
+B4,87,South Quad,845,Red Maple,Acer rubrum,yes,L,0.889357822,no,1,good,2.794
+B4,231,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,L,0.8899944418,YES,2,good,2.796
+B4,255,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,L,0.3399549584,no,1,good,1.068
+B4,323,Academic Quad,,Red Maple,Acer rubrum,yes,L,0.2966648139,no,1,good,0.932
+B4,335,Academic Quad,,Red Maple,Acer rubrum,yes,L,0.2944366447,no,1,good,0.925
+B4,339,Academic Quad,,Red Maple,Acer rubrum,yes,L,0.4348113045,no,1,good,1.366
+B4,340,Academic Quad,,Red Maple,Acer rubrum,yes,L,0.3851549623,yes,2,good,1.21
+

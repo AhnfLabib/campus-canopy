@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --bark: #1e1208;
+  --bark2: #2c1a0e;
+  --moss: #3b5e3a;
+  --sage: #7a9e7a;
+  --canopy: #4a7c59;
+  --leaf: #8dc87a;
+  --sun: #d4a843;
+  --cream: #f5efe0;
+  --native: #52b788;
+  --nonnative: #e07a3a;
+}
+
+@theme inline {
+  --color-background: var(--bark);
+  --color-foreground: var(--cream);
+  --font-sans: var(--font-dm-sans);
+  --font-mono: var(--font-dm-mono);
+}
+
+body {
+  background-color: var(--bark);
+  color: var(--cream);
+}
+
+.heading-font {
+  font-family: var(--font-playfair), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+.leaflet-tile-pane {
+  filter: saturate(0.65) brightness(0.88) sepia(0.2);
+}
+
+.tree-marker {
+  border-radius: 9999px;
+  transform: translate(-50%, -50%) scale(1);
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+  cursor: pointer;
+}
+
+.tree-marker:hover {
+  transform: translate(-50%, -50%) scale(1.7);
+  box-shadow: 0 0 0 2px #ffffff;
+}
+
+.zone-marker {
+  border-radius: 9999px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-dm-mono), monospace;
+  color: #f5efe0;
+  cursor: pointer;
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out,
+    border-color 150ms ease-out, background-color 150ms ease-out;
+}
+
+.zone-marker:hover {
+  transform: translate(-50%, -50%) scale(1.05);
+  box-shadow: 0 0 0 2px rgba(244, 239, 224, 0.5);
+}
+
+.leaflet-container .leaflet-popup-content-wrapper {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.leaflet-container .leaflet-popup-content {
+  margin: 0 !important;
+}
+
+.leaflet-container .leaflet-popup-tip {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
