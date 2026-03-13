@@ -301,3 +301,4 @@ Deploy to **Vercel** (zero-config with Next.js). The CSV files in `/public/data/
 - Do not use a heavy charting library for the sidebar bars (pure CSS widths are fine)
 - Do not use `WidthType.PERCENTAGE` in any document generation (not relevant here but noted)
 - Do not import Leaflet at the module level in any component that might be SSR'd — always inside a `useEffect` or behind `dynamic`
+
