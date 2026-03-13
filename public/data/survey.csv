@@ -38,4 +38,623 @@ B4,323,Academic Quad,,Red Maple,Acer rubrum,yes,L,0.2966648139,no,1,good,0.932
 B4,335,Academic Quad,,Red Maple,Acer rubrum,yes,L,0.2944366447,no,1,good,0.925
 B4,339,Academic Quad,,Red Maple,Acer rubrum,yes,L,0.4348113045,no,1,good,1.366
 B4,340,Academic Quad,,Red Maple,Acer rubrum,yes,L,0.3851549623,yes,2,good,1.21
-
+B4,341,Academic Quad,,Red Maple,Acer rubrum,yes,L,3.111797447,no,1,good,9.776
+B4,342,Academic Quad,,Red Maple,Acer rubrum,yes,L,0.2775662208,no,1,good,0.872
+B5,117,GCPA,,Red Maple,Acer rubrum,yes,L,0.2976197436,no,1,good,0.935
+B5,118,GCPA,,Red Maple,Acer rubrum,yes,L,0.4297183463,no,1,good,1.35
+B5,119,GCPA,,Red Maple,Acer rubrum,yes,L,0.6143380803,no,1,good,1.93
+B5,122,GCPA,,Red Maple,Acer rubrum,yes,L,0.3087605896,no,1,good,0.97
+B5,127,GCPA,,Red Maple,Acer rubrum,yes,L,0.5856901906,no,1,good,1.84
+B5,129,GCPA,,Red Maple,Acer rubrum,yes,L,0.3660563691,no,1,good,1.15
+B5,185,Ubben,,Red Maple,Acer rubrum,yes,L,0.2737465021,no,1,good,0.86
+B5,254,Studabaker,,Red Maple,Acer rubrum,yes,L,0.4774648293,no,1,good,1.5
+B5,262,Studabaker,,Red Maple,Acer rubrum,yes,L,0.576140894,no,1,good,1.81
+B4,4,Julian,,Red Maple,Acer rubrum,yes,M,0.2005352283,no,1,good,0.63
+B4,5,Julian,,Red Maple,Acer rubrum,yes,M,0.2450986124,no,1,good,0.77
+B4,137,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,M,0.1410112796,yes,3,good,0.443
+B4,191,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,M,0.2072197359,no,1,good,0.651
+B4,211,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,M,0.1289155039,no,1,good,0.405
+B4,244,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,M,0.1941690306,no,1,good,0.61
+B4,265,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,M,0.2380957949,no,1,good,0.748
+B4,268,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,M,0.1515155058,no,1,good,0.476
+B4,309,Academic Quad,,Red Maple,Acer rubrum,yes,M,0.1400563499,no,1,good,0.44
+B4,316,Academic Quad,,Red Maple,Acer rubrum,yes,M,0.1362366313,no,1,good,0.428
+B4,317,Academic Quad,,Red Maple,Acer rubrum,yes,M,0.1550169146,no,1,good,0.487
+B4,321,Academic Quad,,Red Maple,Acer rubrum,yes,M,0.2508281903,no,1,good,0.788
+B4,324,Academic Quad,,Red Maple,Acer rubrum,yes,M,0.212631004,no,1,good,0.668
+B4,325,Academic Quad,,Red Maple,Acer rubrum,yes,M,0.164884521,no,1,good,0.518
+B4,327,Academic Quad,,Red Maple,Acer rubrum,yes,M,0.1919408614,no,1,good,0.603
+B4,347,Academic Quad,,Red Maple,Acer rubrum,yes,M,0.2501915705,no,1,good,0.786
+B4,356,Addministration,,Red Maple,Acer rubrum,yes,M,0.1583909994,no,1,good,0.4976
+B4,357,Addministration,,Red Maple,Acer rubrum,yes,M,0.1626563518,no,1,good,0.511
+B4,358,Addministration,,Red Maple,Acer rubrum,yes,M,0.1604281826,no,1,good,0.504
+B4,359,Addministration,,Red Maple,Acer rubrum,yes,M,0.1524704355,no,1,good,0.479
+B5,100,GCPA,,Red Maple,Acer rubrum,yes,M,0.2021267777,no,1,good,0.635
+B5,125,GCPA,,Red Maple,Acer rubrum,yes,M,0.1718873385,no,1,good,0.54
+B5,128,GCPA,,Red Maple,Acer rubrum,yes,M,0.2387324146,no,1,good,0.75
+B5,198,Ubben,,Red Maple,Acer rubrum,yes,M,0.1814366351,no,1,good,0.57
+B5,211,Ubben,,Red Maple,Acer rubrum,yes,M,0.1893943823,no,1,good,0.595
+B5,212,Ubben,,Red Maple,Acer rubrum,yes,M,0.1973521294,no,1,good,0.62
+B5,250,Studabaker,,Red Maple,Acer rubrum,yes,M,0.1862112834,no,1,good,0.585
+B4,121,South Quad,,Norway Maple,Acer rubrum,no,S,0.05411268065,no,1,good,0.17
+B4,14,Julian,,Red Maple,Acer rubrum,yes,S,0.05411268065,no,1,good,0.17
+B4,15,Julian,,Red Maple,Acer rubrum,yes,S,0.05092958179,no,1,good,0.16
+B4,17,Julian,,Red Maple,Acer rubrum,yes,S,0.00413802852,no,1,good,0.013
+B4,19,Julian,,Red Maple,Acer rubrum,yes,S,0.05602253997,no,1,good,0.176
+B4,20,Julian,,Red Maple,Acer rubrum,yes,S,0.05665915974,no,1,good,0.178
+B4,21,Julian,,Red Maple,Acer rubrum,yes,S,0.05029296202,no,1,lots of lichen,0.158
+B4,23,Julian,,Red Maple,Acer rubrum,yes,S,0.04933803236,no,1,good,0.155
+B4,24,Julian,,Red Maple,Acer rubrum,yes,S,0.05888732894,no,1,good,0.185
+B4,26,Julian,,Red Maple,Acer rubrum,yes,S,0.05220282133,no,1,good,0.164
+B4,52,Julian,,Red Maple,Acer rubrum,yes,S,0.04965634224,no,1,good,0.156
+B4,53,Julian,,Red Maple,Acer rubrum,yes,S,0.04997465213,no,1,good,0.157
+B4,54,Julian,,Red Maple,Acer rubrum,yes,S,0.05283944111,no,1,good,0.166
+B4,55,Julian,,Red Maple,Acer rubrum,yes,S,0.04870141259,no,1,good,0.153
+B4,56,Julian,,Red Maple,Acer rubrum,yes,S,0.05156620156,no,1,good,0.162
+B4,57,Julian,,Red Maple,Acer rubrum,yes,S,0.05411268065,no,1,good,0.17
+B4,58,Julian,,Red Maple,Acer rubrum,yes,S,0.05315775099,no,1,good,0.167
+B4,59,Julian,,Red Maple,Acer rubrum,yes,S,0.05665915974,no,1,good,0.178
+B4,60,Julian,,Red Maple,Acer rubrum,yes,S,0.0553859202,no,1,good,0.174
+B4,130,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,S,0.1327352225,no,1,good,0.417
+B4,133,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,S,0.07321127382,no,1,good,0.23
+B4,135,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,S,0.06589014644,no,1,good,0.207
+B4,136,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,S,0.1250957853,no,1,good,0.393
+B4,138,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,S,0.1244591655,no,1,good,0.391
+B4,139,Hoover/East College/UB,,Red Maple,Acer rubrum,yes,S,0.1225493062,no,1,good,0.385
+B4,310,Academic Quad,,Red Maple,Acer rubrum,yes,S,0.1177746579,no,1,good,0.37
+B4,311,Academic Quad,,Red Maple,Acer rubrum,yes,S,0.125732405,no,1,good,0.395
+B4,313,Academic Quad,,Red Maple,Acer rubrum,yes,S,0.1266873347,no,1,good,0.398
+B4,314,Academic Quad,,Red Maple,Acer rubrum,yes,S,0.1177746579,no,1,good,0.37
+B4,338,Academic Quad,,Red Maple,Acer rubrum,yes,S,0.1234087429,no,1,good,0.3877
+B5,103,GCPA,,Red Maple,Acer rubrum,yes,S,0.1098169107,no,1,good,0.345
+B5,30,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.1368732511,no,1,good,0.43
+B5,31,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.1305070533,no,1,good,0.41
+B5,32,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.162338042,no,1,good,0.51
+B5,33,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.1543802948,no,1,good,0.485
+B5,34,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.1830281846,no,1,good,0.575
+B5,35,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.1922591713,no,1,good,0.604
+B5,36,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.1814366351,no,1,good,0.57
+B5,37,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.1798450857,no,1,good,0.565
+B5,38,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.1798450857,no,1,good,0.565
+B5,39,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.1814366351,no,1,good,0.57
+B5,40,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.1639295914,no,1,good,0.515
+B5,41,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.1671126902,no,1,good,0.525
+B5,42,Olin,,Sunset maple,Acer rubrum 'Franksred',yes,M,0.1798450857,no,1,good,0.565
+B5,153,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.05411268065,no,1,good,0.17
+B5,154,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.05092958179,no,1,good,0.16
+B5,155,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.04933803236,no,1,good,0.155
+B5,156,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.05188451145,no,1,good,0.163
+B5,157,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.05092958179,no,1,good,0.16
+B5,158,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.05252113122,no,1,good,0.165
+B5,159,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.05411268065,no,1,good,0.17
+B5,160,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.05252113122,no,1,good,0.165
+B5,161,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.05252113122,no,1,good,0.165
+B5,162,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.05092958179,no,1,good,0.16
+B5,163,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.05252113122,no,1,good,0.165
+B5,164,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.04774648293,no,1,good,0.15
+B5,165,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.05092958179,no,1,good,0.16
+B5,166,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.05252113122,no,1,good,0.165
+B5,167,GCPA,,Sunset maple,Acer rubrum 'Franksred',yes,S,0.04997465213,no,1,good,0.157
+B4,249,Hoover/East College/UB,,Silver Maple,Acer saccharinum,yes,L,0.4602760954,no,1,good,1.446
+B5,28,Olin,,Silver Maple,Acer saccharinum,yes,L,1.165014183,no,1,good,3.66
+B5,126,GCPA,,Silver maple,Acer saccharinum,yes,L,1.413295895,no,1,good,4.44
+B5,258,Studabaker,,Silver maple,Acer saccharinum,yes,L,0.8180564075,yes,4,good,2.57
+B4,89,South Quad,830,Sugar Maple,Acer saccharum,yes,L,0.5443099054,no,1,ivy,1.71
+B4,118,South Quad,825,Sugar Maple,Acer saccharum,yes,L,0.9135493733,no,1,good,2.87
+B4,190,Hoover/East College/UB,,Sugar Maple,Acer saccharum,yes,L,0.2772479109,no,1,good,0.871
+B4,243,Hoover/East College/UB,,Sugar Maple,Acer saccharum,yes,L,0.6060620233,YES,2,good,1.904
+B4,275,academic/ Roy,,Sugar Maple,Acer saccharum,yes,L,0.3304056619,no,1,good,1.038
+B4,276,academic/ Roy,,Sugar Maple,Acer saccharum,yes,L,0.4176225707,no,1,good,1.312
+B4,336,Academic Quad,,Sugar Maple,Acer saccharum,yes,L,0.3504591847,no,1,good,1.101
+B5,82,Olin,254,Sugar maple,Acer saccharum,yes,L,0.483831027,no,1,good,1.52
+B5,86,GCPA,705,Sugar Maple,Acer saccharum,yes,L,0.4695070821,no,1,good,1.475
+B5,130,GCPA,,Sugar Maple,Acer saccharum,yes,L,0.3119436885,no,1,good,0.98
+B5,205,Ubben,,Sugar Maple,Acer saccharum,yes,L,0.2944366447,no,1,good,0.925
+B5,216,Ubben,,Sugar Maple,Acer saccharum,yes,L,0.2864788976,no,1,good,0.9
+B5,233,Ubben,,Sugar Maple,Acer saccharum,yes,L,0.3660563691,no,1,good,1.15
+B5,240,Ubben,,Sugar Maple,Acer saccharum,yes,L,0.2673803044,no,1,good,0.84
+B4,37,Julian,660,Sugar Maple,Acer saccharum,yes,M,0.1779352264,no,1,good,0.559
+B4,189,Hoover/East College/UB,,Sugar Maple,Acer saccharum,yes,M,0.2231352302,no,1,good,0.701
+B4,200,Hoover/East College/UB,201,Sugar Maple,Acer saccharum,yes,M,0.2170873424,no,1,good,0.682
+B4,204,Hoover/East College/UB,,Sugar Maple,Acer saccharum,yes,M,0.2139042435,no,1,good,0.672
+B4,264,Hoover/East College/UB,,Sugar Maple,Acer saccharum,yes,M,0.1909859317,no,1,good,0.6
+B5,203,Ubben,,Sugar Maple,Acer saccharum,yes,M,0.2291831181,no,1,good,0.72
+B5,204,Ubben,,Sugar Maple,Acer saccharum,yes,M,0.2084929755,no,1,good,0.655
+B5,213,Ubben,,Sugar Maple,Acer saccharum,yes,M,0.2212253709,no,1,good,0.695
+B5,214,Ubben,,Sugar Maple,Acer saccharum,yes,M,0.2403239641,no,1,good,0.755
+B4,131,Hoover/East College/UB,,Sugar Maple,Acer saccharum,yes,S,0.07321127382,no,1,good,0.23
+B4,132,Hoover/East College/UB,,Sugar Maple,Acer saccharum,yes,S,0.06366197724,no,1,good,0.2
+B4,134,Hoover/East College/UB,,Sugar Maple,Acer saccharum,yes,S,0.07734930234,no,1,good,0.243
+B5,234,Ubben,,Ohio buckeye,Aesculus glabra,yes,M,0.1830281846,no,1,good,0.575
+B5,53,Olin,228,Horse chestnut,Aesculus hippocastanum,no,L,0.3835634129,no,1,good,1.205
+B4,259,Hoover/East College/UB,,Horse Chesnut,Aesculus hippocastanum,no,M,0.1534253651,no,1,good,0.482
+B4,195,Hoover/East College/UB,,Horse Chestnut,Aesculus hippocastanum,no,M,0.1671126902,yes,3,good,0.525
+B4,363,Addministration,,European Adler,Alnus glutinosa,no,M,0.1492873366,no,1,good,0.469
+B5,46,Olin,232,Serviceberry,Amelanchier arborea,yes,L,0.2705634033,yes,3,good,0.85
+B5,177,Ubben,,Serviceberry,Amelanchier arborea,yes,M,0.1766619868,no,1,good,0.555
+B5,178,Ubben,,Serviceberry,Amelanchier arborea,yes,M,0.1718873385,no,1,good,0.54
+B5,207,Ubben,,Serviceberry,Amelanchier arborea,yes,M,0.1543802948,no,1,good,0.485
+B5,208,Ubben,,Serviceberry,Amelanchier arborea,yes,M,0.1687042397,no,1,good,0.53
+B5,74,Olin,260,Pawpaw,Asimina triloba,yes,L,0.2912535459,yes,4,good,0.915
+B5,73,Olin,,Pawpaw,Asimina triloba,yes,M,0.2100845249,yes,2,good,0.66
+B5,75,Olin,261,Pawpaw,Asimina triloba,yes,M,0.1352817016,no,1,good,0.425
+B4,27,Julian,,River birch,Betula nigra,yes,L,0.6366197724,yes,3,good,2
+B4,29,Julian,,River birch,Betula nigra,yes,L,0.7734930234,yes,4,good,2.43
+B4,30,Julian,,river birch,Betula nigra,yes,L,0.7321127382,yes,3,good,2.3
+B4,65,Julian,,river birch,Betula nigra,yes,L,0.7200169625,yes,2,good,2.262
+B5,2,Olin,,River birch,Betula nigra,yes,L,0.8148733086,yes,3,good,2.56
+B5,43,Olin,,River birch,Betula nigra,yes,L,0.7066479473,yes,3,good,2.22
+B5,44,Olin,,River birch,Betula nigra,yes,L,0.6366197724,yes,4,good,2
+B5,45,Olin,,River birch,Betula nigra,yes,L,0.5474930042,yes,3,good,1.72
+B4,32,Julian,631,river birch,Betula nigra,yes,M,0.1591549431,no,1,good,0.5
+B4,28,Julian,,River birch,Betula nigra,yes,S,0.1072704316,no,1,cut 2 trunks,0.337
+B4,31,Julian,,river birch,Betula nigra,yes,S,0.05252113122,yes,3,good,0.165
+B4,142,Hoover/East College/UB,,River Birch,Betula nigra,yes,S,0.103450713,no,1,good,0.325
+B4,145,Hoover/East College/UB,,River Birch,Betula nigra,yes,S,0.1130000096,yes,2,good,0.355
+B4,146,Hoover/East College/UB,,River Birch,Betula nigra,yes,S,0.08339719018,yes,2,good,0.262
+B4,282,academic/ Roy,,European Hornbeam,Carpinus betulus,no,L,0.2759746713,no,1,good,0.867
+B4,337,Academic Quad,,European Hornbeam,Carpinus betulus,no,L,0.4144394718,yes,3,good,1.302
+B4,283,academic/ Roy,,European Hornbeam,Carpinus betulus,no,M,0.1496056465,no,1,good,0.47
+B4,284,academic/ Roy,,European Hornbeam,Carpinus betulus,no,M,0.2189972017,no,1,good,0.688
+B4,285,academic/ Roy,,European Hornbeam,Carpinus betulus,no,M,0.198625369,no,1,good,0.624
+B4,360,Addministration,,European Hornbeam,Carpinus betulus,no,M,0.2177239621,no,1,good,0.684
+B4,361,Addministration,,European Hornbeam,Carpinus betulus,no,M,0.2170873424,no,1,good,0.682
+B4,362,Addministration,,European Hornbeam,Carpinus betulus,no,M,0.1973521294,no,1,good,0.62
+B4,85,South Quad,844,Shagbark Hickory,Carya ovata,yes,L,0.6334366735,no,1,ivy,1.99
+B4,207,Hoover/East College/UB,,Hickory,Carya sp.,yes,S,0.08849014836,no,1,good,0.278
+B4,246,Hoover/East College/UB,,Hickory,Carya sp.,yes,S,0.09549296586,no,1,good,0.3
+B5,252,Studabaker,,Catalpa,Catalpa bignonioides,no,L,1.031324031,no,1,good,3.24
+B5,253,Studabaker,,Catalpa,Catalpa bignonioides,no,M,0.2403239641,no,1,good,0.755
+B4,96,South Quad,887,Hackberry,Celtis occidentalis,yes,L,0.6270704758,no,1,good,1.97
+B4,98,South Quad,889,Hackberry,Celtis occidentalis,yes,L,0.4997465213,no,1,good,1.57
+B5,27,Olin,,Hackberry,Celtis occidentalis,yes,L,0.8505240159,no,1,good,2.672
+B4,312,Academic Quad,,Hackberry,Celtis occidentalis,yes,S,0.09835775483,no,1,good,0.309
+B4,269,Hoover/East College/UB,,Katsura,Cercidiphyllum sp.,no,L,0.8798085254,yes,3,good,2.764
+B4,1,Julian,,Eastern Redbud,Cercis canadensis,yes,L,0.506112719,yes,11,good,1.59
+B4,2,Julian,,Eastern Redbud,Cercis canadensis,yes,L,0.4679155327,yes,3,good,1.47
+B4,18,Julian,,Eastern Redbud,Cercis canadensis,yes,L,0.4784197589,yes,3,good,1.503
+B4,73,South Quad,,Eastern redbud,Cercis canadensis,yes,L,0.2584676276,yes,2,Ivy,0.812
+B4,74,South Quad,,Eastern redbud,Cercis canadensis,yes,L,0.4564563768,no,1,Ivy,1.434
+B4,103,South Quad,832,Eastern Redbud,Cercis canadensis,yes,L,0.5506761031,yes,2,good,1.73
+B4,113,South Quad,,Eastern Redbud,Cercis canadensis,yes,L,0.5112056772,yes,2,good,1.606
+B4,278,academic/ Roy,,Eastern Redbud,Cercis canadensis,yes,L,0.5252113122,no,1,good,1.65
+B5,1,Olin,,Eastern Redbud,Cercis canadensis,yes,L,0.3055774907,yes,3,trimmed + suckers on trunk,0.96
+B5,3,Olin,,Eastern Redbud,Cercis canadensis,yes,L,0.3549155231,yes,3,"suckers, 1/3 trunk cut",1.115
+B5,5,Olin,,Eastern Redbud,Cercis canadensis,yes,L,0.39152116,yes,3,good,1.23
+B5,21,Olin,298,Eastern Redbud,Cercis canadensis,yes,L,0.3183098862,yes,3,good,1
+B5,22,Olin,,Eastern Redbud,Cercis canadensis,yes,L,0.4408591924,yes,3,good,1.385
+B5,23,Olin,301,Eastern Redbud,Cercis canadensis,yes,L,0.4281267969,no,1,good,1.345
+B5,245,Studabaker,,Eastern Redbud,Cercis canadensis,yes,L,0.358098622,no,1,good,1.125
+B4,122,South Quad,,Eastern Redbud,Cercis canadensis,yes,S,0.03819718634,no,1,good,0.12
+B4,123,South Quad,,Eastern Redbud,Cercis canadensis,yes,S,0.03596901714,no,1,good,0.113
+B4,129,South Quad,,Eastern Redbud,Cercis canadensis,yes,S,0.03819718634,no,1,good,0.12
+B5,64,Olin,247,Weeping cedar,Chamaecyparis nootkatensis,no,M,0.1527887454,yes,3,good,0.48
+B4,315,Academic Quad,,Yellow Wood,Cladrastis kentukea,yes,L,0.2988929831,yes,2,good,0.939
+B5,49,Olin,238,Yellow Wood,Cladrastis kentukea,yes,L,0.3660563691,no,1,good,1.15
+B4,354,Addministration,,Yellow Wood,Cladrastis kentukea,yes,M,0.2139042435,no,1,good,0.672
+B5,48,Olin,237,Yellow Wood,Cladrastis kentukea,yes,M,0.1575633937,no,1,good,0.495
+B4,119,South Quad,,Yellow Wood,Cladrastis kentukea,yes,S,0.05474930042,no,1,good,0.172
+B4,355,Addministration,,Yellow Wood,Cladrastis kentukea,yes,S,0.123185926,no,1,good,0.387
+B5,47,Olin,,Smoke tree,Continus coggygria,no,L,0.3135352379,no,1,good,0.985
+B4,226,Hoover/East College/UB,368,Flowering Dogwood,Cornus florida,yes,L,0.5322141297,no,1,good,1.672
+B4,116,South Quad,,Flowering Dogwood,Cornus florida,yes,M,0.164884521,no,1,good,0.518
+B4,140,Hoover/East College/UB,,Flowering Dogwood,Cornus florida,yes,M,0.1289155039,yes,2,good,0.405
+B4,141,Hoover/East College/UB,,Flowering Dogwood,Cornus florida,yes,M,0.1438760686,yes,2,good,0.452
+B4,256,Hoover/East College/UB,,Flowering Dogwood,Cornus florida,yes,M,0.1785718461,yes,5,good,0.561
+B4,367,CDI,,Flowering Dogwood,Cornus florida,yes,S,0.02037183272,no,1,good,0.064
+B4,368,CDI,,Flowering Dogwood,Cornus florida,yes,S,0.03374084794,no,1,Basal shoots,0.106
+B4,369,CDI,,Flowering Dogwood,Cornus florida,yes,S,0.03565070725,no,1,Basal shoots,0.112
+B4,370,CDI,,Flowering Dogwood,Cornus florida,yes,S,0.03023943919,no,1,Basal shoots,0.095
+B5,261,Studabaker,,Flowering Dogwood,Cornus florida,yes,S,0.0875352187,no,1,good,0.275
+B5,263,Studabaker,,Flowering Dogwood,Cornus florida,yes,S,0.06366197724,no,1,good,0.2
+B4,109,South Quad,903,Hawthorn,Crataegus monogyna,yes,L,0.3374084794,no,1,good,1.06
+B4,110,South Quad,905,Hawthorn,Crataegus monogyna,yes,L,0.2737465021,yes,3,good,0.86
+B4,108,South Quad,902,Hawthorn,Crataegus monogyna,yes,M,0.2247267796,no,1,good,0.706
+B4,322,Academic Quad,,Hawthorn,Crataegus monogyna,yes,M,0.1502422663,no,1,good,0.472
+B4,344,Academic Quad,,Hawthorn,Crataegus monogyna,yes,M,0.1925774811,no,1,good,0.605
+B4,345,Academic Quad,,Hawthorn,Crataegus monogyna,yes,M,0.2135859336,yes,2,good,0.671
+B4,346,Academic Quad,,Hawthorn,Crataegus monogyna,yes,M,0.2059464964,no,1,good,0.647
+B4,348,Addministration,,Hawthorn,Crataegus monogyna,yes,M,0.2253633994,yes,2,good,0.708
+B4,349,Addministration,,Hawthorn,Crataegus monogyna,yes,M,0.2164507226,yes,2,good,0.68
+B4,352,Addministration,,Hawthorn,Crataegus monogyna,yes,M,0.1518338157,no,1,good,0.477
+B4,353,Addministration,,Hawthorn,Crataegus monogyna,yes,M,0.1311436731,no,1,good,0.412
+B5,65,Olin,248,Hawthorn,Crataegus monogyna,yes,M,0.2355493158,no,1,good,0.74
+B5,66,Olin,249,Hawthorn,Crataegus monogyna,yes,M,0.1718873385,no,1,good,0.54
+B5,87,GCPA,,Hawthorn,Crataegus monogyna,yes,M,0.2100845249,no,1,good,0.66
+B4,215,Hoover/East College/UB,,Hawthorne,Crataegus monogyna,yes,M,0.2177239621,no,1,good,0.684
+B4,222,Hoover/East College/UB,,Hawthorne,Crataegus monogyna,yes,M,0.2091295952,no,1,good,0.657
+B4,223,Hoover/East College/UB,,Hawthorne,Crataegus monogyna,yes,M,0.2129493139,no,1,good,0.669
+B4,83,South Quad,839,Hawthorn,Crataegus monogyna,yes,S,0.1241408556,no,1,good,0.39
+B4,84,South Quad,838,Hawthorn,Crataegus monogyna,yes,S,0.1368732511,no,1,good,0.43
+B4,105,South Quad,829,American Beech,Fagus grandifolia,yes,L,0.8594366927,no,1,moss,2.7
+B5,192,Ubben,,American Beech,Fagus grandifolia,yes,L,0.8467042972,no,1,good,2.66
+B5,259,Studabaker,,American Beech,Fagus grandifolia,yes,L,0.6525352667,no,1,good,2.05
+B4,202,Hoover/East College/UB,,American Beech,Fagus grandifolia,yes,M,0.1311436731,no,1,good,0.412
+B4,214,Hoover/East College/UB,,American Beech,Fagus grandifolia,yes,M,0.1429211389,yes,2,good,0.449
+B4,8,Julian,,Green Ash,Fraxinus pennsylvanica,yes,L,0.2673803044,no,1,"Exposed roots, and bulging tree base",0.84
+B4,9,Julian,,Green Ash,Fraxinus pennsylvanica,yes,L,0.2683352341,no,1,"Exposed roots, and bulging tree base",0.843
+B4,10,Julian,,Green Ash,Fraxinus pennsylvanica,yes,L,0.2562394584,no,1,"Exposed roots, and bulging tree base",0.805
+B4,11,Julian,,Green Ash,Fraxinus pennsylvanica,yes,L,0.3023943919,no,1,"Exposed roots, and bulging tree base",0.95
+B4,12,Julian,,Green Ash,Fraxinus pennsylvanica,yes,L,0.3004845326,no,1,"Exposed roots, and bulging tree base",0.944
+B4,16,Julian,,Green Ash,Fraxinus pennsylvanica,yes,L,0.2610141067,no,1,"Exposed roots, and bulging tree base",0.82
+B4,22,Julian,,Green Ash,Fraxinus pennsylvanica,yes,L,0.3062141105,no,1,good,0.962
+B4,66,Julian,,Green Ash,Fraxinus pennsylvanica,yes,L,0.6156113199,yes,2,good,1.934
+B4,67,Julian,,Green Ash,Fraxinus pennsylvanica,yes,L,0.3514141143,no,1,good,1.104
+B4,227,Hoover/East College/UB,,Green Ash,Fraxinus pennsylvanica,yes,L,0.6054254035,YES,2,good,1.902
+B4,229,Hoover/East College/UB,,Green Ash,Fraxinus pennsylvanica,yes,L,0.5048394795,no,1,good,1.586
+B4,235,Hoover/East College/UB,,Green Ash,Fraxinus pennsylvanica,yes,L,0.553859202,no,1,good,1.74
+B4,237,Hoover/East College/UB,,Green Ash,Fraxinus pennsylvanica,yes,L,1.184112777,no,1,good,3.72
+B4,247,Hoover/East College/UB,,Green Ash,Fraxinus pennsylvanica,yes,L,0.5920563883,no,1,good,1.86
+B4,373,Peeler,,Green Ash,Fraxinus pennsylvanica,yes,L,0.3819718634,no,1,good,1.2
+B4,379,Peeler,,Green Ash,Fraxinus pennsylvanica,yes,L,0.2673803044,no,1,good,0.84
+B4,380,Peeler,,Green Ash,Fraxinus pennsylvanica,yes,L,0.3262676333,no,1,good,1.025
+B4,381,Peeler,,Green Ash,Fraxinus pennsylvanica,yes,L,0.3078056599,no,1,good,0.967
+B4,382,Peeler,,Green Ash,Fraxinus pennsylvanica,yes,L,0.3023943919,no,1,good,0.95
+B5,175,Ubben,,Green Ash,Fraxinus pennsylvanica,yes,L,0.3310422816,no,1,good,1.04
+B5,179,Ubben,,Green Ash,Fraxinus pennsylvanica,yes,L,0.6557183655,no,1,good,2.06
+B4,68,Julian,,gingko,Ginkgo biloba,no,L,0.5315775099,no,1,good,1.67
+B4,99,South Quad,890,Gingko,Ginkgo biloba,no,L,1.301887434,yes,3,good,4.09
+B4,300,Academic Quad,,Gingko,Ginkgo biloba,no,L,0.3138535478,no,1,good,0.986
+B4,301,Academic Quad,,Gingko,Ginkgo biloba,no,L,0.3294507322,no,1,good,1.035
+B5,88,GCPA,,Gingko,Ginkgo biloba,no,L,0.4233521486,no,1,good,1.33
+B5,90,GCPA,,Gingko,Ginkgo biloba,no,L,0.2705634033,no,1,good,0.85
+B5,102,GCPA,,Gingko,Ginkgo biloba,no,M,0.2339577663,no,1,good,0.735
+B4,186,Hoover/East College/UB,,Gingko,Ginkgo biloba,no,S,0.100585924,no,1,good,0.316
+B5,24,Olin,,Gingko,Ginkgo biloba,no,S,0.08435211984,no,1,good,0.265
+B5,25,Olin,,Gingko,Ginkgo biloba,no,S,0.08912676813,no,1,good,0.28
+B5,101,GCPA,,Gingko,Ginkgo biloba,no,S,0.09549296586,no,1,good,0.3
+B5,115,GCPA,,Gingko,Ginkgo biloba,no,S,0.1066338119,no,1,good,0.335
+B4,3,Julian,,Honey Locust,Gleditsia triacanthos,yes,L,0.6652676621,no,1,good,2.09
+B4,13,Julian,,Honey Locust,Gleditsia triacanthos,yes,L,0.360645101,no,1,good,1.133
+B4,25,Julian,,Honey Locust,Gleditsia triacanthos,yes,L,0.4023436961,no,1,good,1.264
+B4,41,Julian,,Honey Locust,Gleditsia triacanthos,yes,L,0.3469577759,no,1,good,1.09
+B4,42,Julian,,Honey Locust,Gleditsia triacanthos,yes,L,0.3087605896,no,1,good,0.97
+B4,43,Julian,,Honey Locust,Gleditsia triacanthos,yes,L,0.321492985,no,1,good,1.01
+B4,45,Julian,,Honey Locust,Gleditsia triacanthos,yes,L,0.483831027,no,1,good,1.52
+B4,46,Julian,589,Honey Locust,Gleditsia triacanthos,yes,L,0.4488169395,no,1,good,1.41
+B4,47,Julian,590,Honey Locust,Gleditsia triacanthos,yes,L,0.3756056657,no,1,good,1.18
+B4,48,Julian,591,Honey Locust,Gleditsia triacanthos,yes,L,0.4169859509,no,1,good,1.31
+B4,49,Julian,592,Honey Locust,Gleditsia triacanthos,yes,L,0.5166169453,no,1,good,1.623
+B4,63,Julian,,Honey Locust,Gleditsia triacanthos,yes,L,0.9326479665,no,1,good,2.93
+B4,64,Julian,,Honey Locust,Gleditsia triacanthos,yes,L,0.4908338445,no,1,good,1.542
+B4,97,South Quad,,Honey Locust,Gleditsia triacanthos,yes,L,0.5411268065,no,1,good,1.7
+B4,158,GCPA,,Honey Locust,Gleditsia triacanthos,yes,L,0.3883380611,no,1,good,1.22
+B5,26,Olin,,Honey locust,Gleditsia triacanthos,yes,L,0.5188451145,no,1,good,1.63
+B5,26,Olin,,Honey Locust,Gleditsia triacanthos,yes,L,0.5188451145,no,1,good,1.63
+B5,108,GCPA,,Honey Locust,Gleditsia triacanthos,yes,L,0.3294507322,no,1,good,1.035
+B5,112,GCPA,,Honey Locust,Gleditsia triacanthos,yes,L,0.3485493254,no,1,good,1.095
+B5,113,GCPA,,Honey Locust,Gleditsia triacanthos,yes,L,0.358098622,no,1,good,1.125
+B5,114,GCPA,,Honey Locust,Gleditsia triacanthos,yes,L,0.3405915782,no,1,good,1.07
+B5,116,GCPA,,Honey Locust,Gleditsia triacanthos,yes,L,0.265788755,no,1,good,0.835
+B5,123,GCPA,,Honey Locust,Gleditsia triacanthos,yes,L,0.4695070821,no,1,good,1.475
+B5,138,GCPA,,Honey Locust,Gleditsia triacanthos,yes,L,0.3453662265,no,1,good,1.085
+B5,139,GCPA,,Honey Locust,Gleditsia triacanthos,yes,L,0.5411268065,no,1,good,1.7
+B5,172,Ubben,,Honey Locust,Gleditsia triacanthos,yes,L,0.3947042589,no,1,good,1.24
+B5,266,Pulliam,,Honey Locust,Gleditsia triacanthos,yes,L,0.5188451145,no,1,good,1.63
+B5,267,Pulliam,,Honey Locust,Gleditsia triacanthos,yes,L,0.3947042589,no,1,good,1.24
+B5,268,Pulliam,,Honey Locust,Gleditsia triacanthos,yes,L,0.4710986316,no,1,good,1.48
+B5,269,Pulliam,,Honey Locust,Gleditsia triacanthos,yes,L,0.4933803236,no,1,good,1.55
+B5,270,Pulliam,763,Honey Locust,Gleditsia triacanthos,yes,L,0.3262676333,no,1,good,1.025
+B5,271,Pulliam,,Honey Locust,Gleditsia triacanthos,yes,L,0.3008028424,no,1,good,0.945
+B5,272,Pulliam,,Honey Locust,Gleditsia triacanthos,yes,L,0.3023943919,no,1,good,0.95
+B5,273,Pulliam,,Honey Locust,Gleditsia triacanthos,yes,L,0.3437746771,no,1,good,1.08
+B4,44,Julian,,Honey Locust,Gleditsia triacanthos,yes,M,0.2075380458,no,1,good,0.652
+B4,320,Academic Quad,,Honey locust,Gleditsia triacanthos,yes,M,0.2396873443,no,1,good,0.753
+B5,89,GCPA,,Honey Locust,Gleditsia triacanthos,yes,M,0.1432394488,no,1,good,0.45
+B5,93,GCPA,,Honey Locust,Gleditsia triacanthos,yes,M,0.1448309982,no,1,good,0.455
+B5,98,GCPA,,Honey Locust,Gleditsia triacanthos,yes,M,0.1480140971,no,1,good,0.465
+B5,134,GCPA,,Honey Locust,Gleditsia triacanthos,yes,M,0.1925774811,no,1,good,0.605
+B5,168,GCPA,,Honey Locust,Gleditsia triacanthos,yes,M,0.1527887454,no,1,good,0.48
+B5,186,Ubben,,Honey Locust,Gleditsia triacanthos,yes,M,0.1534253651,no,1,good,0.482
+B5,187,Ubben,,Honey Locust,Gleditsia triacanthos,yes,M,0.184619734,no,1,good,0.58
+B5,188,Ubben,,Honey Locust,Gleditsia triacanthos,yes,M,0.1639295914,no,1,good,0.515
+B5,189,Ubben,,Honey Locust,Gleditsia triacanthos,yes,M,0.1636112815,no,1,good,0.514
+B5,190,Ubben,,Honey Locust,Gleditsia triacanthos,yes,M,0.1591549431,no,1,good,0.5
+B5,193,Ubben,,Honey Locust,Gleditsia triacanthos,yes,M,0.1750704374,no,1,good,0.55
+B5,194,Ubben,,Honey Locust,Gleditsia triacanthos,yes,M,0.184619734,no,1,good,0.58
+B5,195,Ubben,,Honey Locust,Gleditsia triacanthos,yes,M,0.1814366351,no,1,good,0.57
+B5,196,Ubben,,Honey Locust,Gleditsia triacanthos,yes,M,0.1798450857,no,1,good,0.565
+B5,197,Ubben,,Honey Locust,Gleditsia triacanthos,yes,M,0.1862112834,no,1,good,0.585
+B4,242,Hoover/East College/UB,,Kentucky Coffee,Gymnocladus dioicus,yes,M,0.1502422663,no,1,good,0.472
+B5,136,GCPA,,Kentucky coffee,Gymnocladus dioicus,yes,M,0.1750704374,no,1,good,0.55
+B4,193,Hoover/East College/UB,,black walnut,Juglans nigra,yes,L,0.7365690766,no,1,good,2.314
+B4,286,academic/ Roy,,Black Walnut,Juglans nigra,yes,L,0.8403380995,no,1,good,2.64
+B5,265,Studabaker,,Black walnut,Juglans nigra,yes,L,0.3962958083,no,1,good,1.245
+B5,67,Olin,,Black walnut,Juglans nigra,yes,M,0.2355493158,no,1,dead,0.74
+B5,70,Olin,,Tamarack,Larix laricina,yes,L,0.3262676333,no,1,good,1.025
+B5,68,Olin,,Tamarack,Larix laricina,yes,M,0.2323662169,no,1,good,0.73
+B4,117,South Quad,791,Sweet gum,Liquidambar styraciflua,no,L,0.7416620348,no,1,good,2.33
+B4,192,Hoover/East College/UB,,Sweet Gum,Liquidambar styraciflua,no,L,0.3390000288,no,1,good,1.065
+B4,217,Hoover/East College/UB,,Sweet Gum,Liquidambar styraciflua,no,L,0.41953243,no,1,good,1.318
+B4,218,Hoover/East College/UB,,Sweet Gum,Liquidambar styraciflua,no,L,0.4965634224,no,1,good,1.56
+B4,245,Hoover/East College/UB,,Sweet Gum,Liquidambar styraciflua,no,L,0.492107084,no,1,good,1.546
+B4,250,Hoover/East College/UB,,Sweet Gum,Liquidambar styraciflua,no,L,0.6709972401,no,1,good,2.108
+B4,260,Hoover/East College/UB,,Sweet Gum,Liquidambar styraciflua,no,L,0.5092958179,no,1,good,1.6
+B4,34,Julian,657,sweetgum,Liquidambar styraciflua,yes,L,0.4682338426,no,1,good,1.471
+B4,35,Julian,,sweetgum,Liquidambar styraciflua,yes,L,0.5220282133,no,1,good,1.64
+B4,36,Julian,659,sweetgum,Liquidambar styraciflua,yes,L,0.4806479281,no,1,good,1.51
+B4,38,Julian,661,sweetgum,Liquidambar styraciflua,yes,L,0.4344929946,no,1,good,1.365
+B4,39,Julian,662,sweetgum,Liquidambar styraciflua,yes,L,0.3294507322,no,1,good,1.035
+B4,205,Hoover/East College/UB,,Sweetgum,Liquidambar styraciflua,yes,L,0.4469070802,no,1,good,1.404
+B4,372,CDI,,Sweetgum,Liquidambar styraciflua,yes,L,0.6652676621,no,1,good,2.09
+B5,4,Olin,,Sweetgum,Liquidambar styraciflua,yes,L,0.2556028386,no,1,good,0.803
+B5,6,Olin,,Sweetgum,Liquidambar styraciflua,yes,L,0.3374084794,no,1,good,1.06
+B5,19,Olin,,Sweetgum,Liquidambar styraciflua,yes,L,0.299211293,no,1,good,0.94
+B5,20,Olin,,Sweetgum,Liquidambar styraciflua,yes,L,0.2817042493,no,1,good,0.885
+B5,97,GCPA,,Sweetgum,Liquidambar styraciflua,yes,L,0.4742817304,no,1,good,1.49
+B5,220,Ubben,,Sweetgum,Liquidambar styraciflua,yes,L,0.8944507802,no,1,good,2.81
+B5,257,Studabaker,,Sweetgum,Liquidambar styraciflua,yes,L,0.7321127382,no,1,good,2.3
+B4,147,Hoover/East College/UB,,Sweet Gum,Liquidambar styraciflua,no,S,0.1225493062,no,1,good,0.385
+B4,86,South Quad,843,Tulip Poplar,Liriodendron tulipifera,yes,L,1.250957853,no,1,Virginia Creeper,3.93
+B4,298,Academic Quad,,Tulip Poplar,Liriodendron tulipifera,yes,L,0.3756056657,no,1,black fungus,1.18
+B5,173,Ubben,,Tulip poplar,Liriodendron tulipifera,yes,L,0.7894085177,no,1,good,2.48
+B5,255,Studabaker,,Tulip Poplar,Liriodendron tulipifera,yes,L,0.7512113314,no,1,good,2.36
+B5,256,Studabaker,,Tulip Poplar,Liriodendron tulipifera,yes,L,0.7989578143,no,1,good,2.51
+B4,143,Hoover/East College/UB,,Tulip Poplar,Liriodendron tulipifera,yes,M,0.1951239602,no,1,good,0.613
+B4,144,Hoover/East College/UB,,Tulip Poplar,Liriodendron tulipifera,yes,M,0.1979887492,no,1,good,0.622
+B4,149,Hoover/East College/UB,,Tulip poplar,Liriodendron tulipifera,yes,M,0.1276422644,no,1,good,0.401
+B4,188,Hoover/East College/UB,,Tulip Poplar,Liriodendron tulipifera,yes,M,0.1795267758,no,1,good,0.564
+B4,209,Hoover/East College/UB,,Tulip Poplar,Liriodendron tulipifera,yes,M,0.2088112853,no,1,good,0.656
+B4,210,Hoover/East College/UB,,Tulip Poplar,Liriodendron tulipifera,yes,M,0.19576058,no,1,good,0.615
+B4,212,Hoover/East College/UB,,Tulip Poplar,Liriodendron tulipifera,yes,M,0.2135859336,no,1,good,0.671
+B4,213,Hoover/East College/UB,,Tulip Poplar,Liriodendron tulipifera,yes,M,0.206901426,no,1,good,0.65
+B4,241,Hoover/East College/UB,,Tulip Popular,Liriodendron tulipifera,yes,M,0.1900310021,no,1,good,0.597
+B4,104,South Quad,783,Cucumber Magnolia,Magnolia acuminata,no,L,0.553859202,yes,2,good,1.74
+B5,264,Studabaker,,Cucumber Magnolia,Magnolia acuminata,no,L,0.5092958179,no,1,good,1.6
+B5,135,GCPA,,Cucumber Magnolia,Magnolia grandiflora,no,L,0.310352139,no,1,good,0.975
+B4,343,Academic Quad,,Sweet Bay Magnolia,Magnolia virginiana,no,S,,no,1,good,
+B4,114,South Quad,816,Crabapple,Malus sylvestris,yes,L,0.2641972055,yes,3,good,0.83
+B4,115,South Quad,821,Crabapple,Malus sylvestris,yes,L,0.2858422778,yes,3,good,0.898
+B4,154,GCPA,,Crabapple,Malus sylvestris,yes,M,0.2037183272,no,1,good,0.64
+B4,155,GCPA,,Crabapple,Malus sylvestris,yes,M,0.1750704374,no,1,good,0.55
+B4,156,GCPA,,Crabapple,Malus sylvestris,yes,M,0.162338042,no,1,good,0.51
+B4,288,academic/ Roy,,Crabapple,Malus sylvestris,yes,M,0.2164507226,no,1,good,0.68
+B5,7,Olin,287,Crabapple,Malus sylvestris,yes,M,0.1636112815,no,1,good,0.514
+B5,8,Olin,288,Crabapple,Malus sylvestris,yes,M,0.1575633937,no,1,good,0.495
+B5,9,Olin,286,Crabapple,Malus sylvestris,yes,M,0.1830281846,no,1,good,0.575
+B5,10,Olin,285,Crabapple,Malus sylvestris,yes,M,0.1750704374,no,1,good,0.55
+B5,12,Olin,289,Crabapple,Malus sylvestris,yes,M,0.1480140971,no,1,good,0.465
+B5,14,Olin,292,Crabapple,Malus sylvestris,yes,M,0.1511971959,no,1,good,0.475
+B5,15,Olin,291,Crabapple,Malus sylvestris,yes,M,0.1448309982,no,1,good,0.455
+B5,16,Olin,293,Crabapple,Malus sylvestris,yes,M,0.2164507226,no,1,good,0.68
+B5,17,Olin,294,Crabapple,Malus sylvestris,yes,M,0.1591549431,no,1,good,0.5
+B5,18,Olin,295,Crabapple,Malus sylvestris,yes,M,0.1543802948,no,1,good,0.485
+B4,153,GCPA,,Crabapple,Malus sylvestris,yes,S,0.09867606472,no,1,good,0.31
+B4,371,CDI,,Crabapple,Malus sylvestris,yes,S,0.1104535305,no,1,dead,0.347
+B5,11,Olin,284,Crabapple,Malus sylvestris,yes,S,0.1050422624,no,1,good,0.33
+B5,13,Olin,290,Crabapple,Malus sylvestris,yes,S,0.1082253613,no,1,good,0.34
+B5,77,Olin,262,Medlar,Mespilus germanica,no,L,0.2673803044,yes,3,good,0.84
+B5,91,GCPA,,Dawn redwood,Metasequoia glyptostroboides,no,L,0.8148733086,no,1,good,2.56
+B5,63,Olin,,White mulberry,Morus alba,no,M,0.1273239545,no,1,good,0.4
+B4,295,Academic Quad,,Black gum,Nyssa sylvatica,yes,L,0.1381464906,no,1,good,0.434
+B4,219,Hoover/East College/UB,,Black Gum,Nyssa sylvatica,yes,S,0.1228676161,no,1,good,0.386
+B4,33,Julian,,Norway spruce,Picea abies,no,L,0.2705634033,no,1,good,0.85
+B5,283,Pulliam,,Norway spruce,Picea abies,no,M,0.2578310078,no,1,good,0.81
+B4,329,Academic Quad,,Serbian spruce,Picea omorika,no,M,0.1658394507,no,1,good,0.521
+B4,330,Academic Quad,,Serbian spruce,Picea omorika,no,M,0.1983070591,no,1,good,0.623
+B4,331,Academic Quad,,Serbian spruce,Picea omorika,no,M,0.1457859279,no,1,good,0.458
+B5,104,GCPA,,Serbian spruce,Picea omorika,no,M,0.1750704374,no,1,good,0.55
+B5,150,GCPA,,Serbian spruce,Picea omorika,no,M,0.1496056465,no,1,good,0.47
+B5,151,GCPA,,Serbian spruce,Picea omorika,no,M,0.1496056465,no,1,good,0.47
+B5,170,GCPA,,Serbian spruce,Picea omorika,no,M,0.1480140971,no,1,good,0.465
+B5,152,GCPA,,Serbian spruce,Picea omorika,no,S,0.1114084602,no,1,good,0.35
+B4,281,academic/ Roy,,Colorado Spruce,Picea pungens,yes,L,0.2896619964,no,1,good,0.91
+B5,105,GCPA,,Blue spruce,Picea pungens,no,S,0.02546479089,no,1,good,0.08
+B5,120,GCPA,,Blue spruce,Picea pungens,no,S,0.02546479089,no,1,good,0.08
+B4,332,Academic Quad,,Austrian Pine,Pinus nigra,no,M,0.2129493139,no,1,good,0.669
+B4,78,South Quad,,Eastern White Pine,Pinus strobus,yes,L,0.427808487,yes,2,Virginia creeper,1.344
+B4,79,South Quad,,Eastern White Pine,Pinus strobus,yes,L,0.369239468,no,1,Virginia creeper,1.16
+B4,80,South Quad,,Eastern White Pine,Pinus strobus,yes,L,0.4227155289,no,1,Virginia creeper,1.328
+B4,81,South Quad,,Eastern White Pine,Pinus strobus,yes,L,0.6143380803,no,1,good,1.93
+B4,90,South Quad,886,Eastern White Pine,Pinus strobus,yes,L,0.3469577759,no,1,good,1.09
+B4,91,South Quad,881,Eastern White Pine,Pinus strobus,yes,L,0.3533239737,no,1,Virginia Creeper,1.11
+B4,92,South Quad,884,Eastern White Pine,Pinus strobus,yes,L,0.2737465021,no,1,Virginia Creeper and Ivy,0.86
+B4,93,South Quad,883,Eastern White Pine,Pinus strobus,yes,L,0.4590028559,yes,2,good,1.442
+B4,101,South Quad,835,Eastern White Pine,Pinus strobus,yes,L,0.5825070917,yes,2,good,1.83
+B4,280,academic/ Roy,,Eastern White Pine,Pinus strobus,yes,L,0.4806479281,no,1,good,1.51
+B4,287,academic/ Roy,,Eastern White Pine,Pinus strobus,yes,L,0.47555497,no,1,good,1.494
+B4,333,Academic Quad,,Eastern White Pine,Pinus strobus,yes,L,0.4201690498,no,1,borrow holes around breast height with waxy substance filling them,1.32
+B5,72,Olin,,Eastern White Pine,Pinus strobus,yes,L,0.3469577759,no,1,good,1.09
+B5,76,Olin,258,Eastern white pine,Pinus strobus,yes,L,0.4774648293,no,1,good,1.5
+B5,99,GCPA,,Eastern White Pine,Pinus strobus,yes,L,0.3055774907,no,1,good,0.96
+B5,229,Ubben,,Eastern White Pine,Pinus strobus,yes,L,0.3787887646,no,1,good,1.19
+B5,230,Ubben,,Eastern White Pine,Pinus strobus,yes,L,0.4695070821,no,1,good,1.475
+B4,100,South Quad,899,Hackberry,Pinus strobus,yes,L,0.3119436885,no,1,good,0.98
+B4,76,South Quad,,Eastern white pine,Pinus strobus,yes,M,0.2482817112,no,1,good,0.78
+B4,94,South Quad,882,Eastern White Pine,Pinus strobus,yes,M,0.2546479089,no,1,good,0.8
+B4,279,academic/ Roy,,Eastern White Pine,Pinus strobus,yes,S,0.1263690248,no,1,good,0.397
+B4,173,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,M,0.1375098708,no,1,good,0.432
+B4,233,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,M,0.1655211408,no,1,good,0.52
+B4,165,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.1028140932,no,1,good,0.323
+B4,166,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.0967662054,no,1,good,0.304
+B4,167,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.09294648677,no,1,good,0.292
+B4,168,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.1053605723,no,1,good,0.331
+B4,169,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.1219126864,no,1,good,0.383
+B4,170,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.1212760666,no,1,good,0.381
+B4,171,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.1270056446,no,1,good,0.399
+B4,172,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.1056788822,no,1,good,0.332
+B4,174,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.125732405,yes,2,good,0.395
+B4,175,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.1244591655,no,1,good,0.391
+B4,176,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.114591559,no,1,good,0.36
+B4,177,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.09835775483,no,1,good,0.309
+B4,178,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.1098169107,no,1,good,0.345
+B4,179,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.1024957834,no,1,good,0.322
+B4,180,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.09740282517,no,1,good,0.306
+B4,181,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.1120450799,no,1,good,0.352
+B4,182,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.1120450799,no,1,good,0.352
+B4,183,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.1075887415,no,1,good,0.338
+B4,184,Hoover/East College/UB,,London Plane,Platanus × acerifolia,no,S,0.09931268449,no,1,good,0.312
+B4,82,South Quad,,American Sycamore,Platanus occidentalis,yes,L,0.9803944494,no,1,ivy,3.08
+B4,88,South Quad,,American Sycamore,Platanus occidentalis,yes,L,0.9071831756,no,1,ivy,2.85
+B4,297,Academic Quad,,American sycamore,Platanus occidentalis,yes,L,0.5035662399,no,1,good,1.582
+B5,206,Ubben,,American Sycamore,Platanus occidentalis,yes,L,0.3039859413,no,1,good,0.955
+B5,209,Ubben,,American Sycamore,Platanus occidentalis,yes,L,0.3119436885,no,1,good,0.98
+B5,215,Ubben,,American Sycamore,Platanus occidentalis,yes,L,0.3151267873,no,1,good,0.99
+B5,217,Ubben,,American Sycamore,Platanus occidentalis,yes,L,0.3771972151,no,1,good,1.185
+B5,218,Ubben,,American Sycamore,Platanus occidentalis,yes,L,0.4010704566,no,1,good,1.26
+B5,223,Ubben,,American Sycamore,Platanus occidentalis,yes,L,2.167690325,yes,3,good,6.81
+B5,226,Ubben,,American Sycamore,Platanus occidentalis,yes,L,0.4281267969,no,1,good,1.345
+B5,227,Ubben,,American Sycamore,Platanus occidentalis,yes,L,0.2944366447,no,1,good,0.925
+B5,231,Ubben,,American Sycamore,Platanus occidentalis,yes,L,0.2578310078,no,1,good,0.81
+B5,232,Ubben,,American Sycamore,Platanus occidentalis,yes,L,0.369239468,no,1,good,1.16
+B5,236,Ubben,,American Sycamore,Platanus occidentalis,yes,L,0.3660563691,no,1,good,1.15
+B5,241,Ubben,,American Sycamore,Platanus occidentalis,yes,L,0.3628732702,no,1,good,1.14
+B4,257,Hoover/East College/UB,,American Sycamore,Platanus occidentalis,yes,M,0.2314112873,no,1,good,0.727
+B4,296,Academic Quad,,American sycamore,Platanus occidentalis,yes,M,0.9485634608,no,1,good,2.98
+B5,219,Ubben,,American Sycamore,Platanus occidentalis,yes,M,0.2196338215,no,1,good,0.69
+B4,148,Hoover/East College/UB,,American Sycamore,Platanus occidentalis,yes,S,0.08817183847,no,1,good,0.277
+B5,57,Olin,,Chinese arborvite,Platycladus orientalis,no,M,0.19576058,yes,2,good,0.615
+B5,58,Olin,,Chinese arborvite,Platycladus orientalis,no,M,0.206901426,yes,3,good,0.65
+B5,60,Olin,,Chinese arborvite,Platycladus orientalis,no,M,0.2100845249,yes,2,good,0.66
+B5,59,Olin,,Chinese arborvite,Platycladus orientalis,no,S,0.1219126864,yes,2,good,0.383
+B5,228,Ubben,,Eastern Cottonwood,Populus deltoides,yes,L,1.502422663,no,1,good,4.72
+B4,151,GCPA,,Cherry,Prunus avium,no,M,0.2164507226,no,1,good,0.68
+B4,152,GCPA,,Cherry,Prunus avium,no,M,0.2260000192,no,1,good,0.71
+B5,141,GCPA,,Cherry,Prunus avium,no,M,0.1559718442,no,1,good,0.49
+B5,142,GCPA,,Cherry,Prunus avium,no,M,0.2132676237,no,1,good,0.67
+B5,143,GCPA,,Cherry,Prunus avium,no,M,0.2307746675,no,1,good,0.725
+B5,146,GCPA,,Cherry,Prunus avium,no,M,0.1591549431,no,1,good,0.5
+B5,147,GCPA,,Cherry,Prunus avium,no,M,0.1591549431,no,1,good,0.5
+B5,148,GCPA,,Cherry,Prunus avium,no,M,0.2132676237,no,1,good,0.67
+B5,149,GCPA,,Cherry,Prunus avium,no,M,0.184619734,no,1,good,0.58
+B5,280,Pulliam,,Cherry Plum,Prunus cerasifera,no,M,0.2291831181,no,1,good,0.72
+B5,281,Pulliam,,Cherry Plum,Prunus cerasifera,no,M,0.1702957891,no,1,good,0.535
+B5,282,Pulliam,,Cherry Plum,Prunus cerasifera,no,M,0.2355493158,no,1,good,0.74
+B4,95,South Quad,881,Black Cherry,Prunus serotina,yes,L,0.805324012,no,1,good,2.53
+B5,83,Olin,,Black cherry,Prunus serotina,yes,M,0.1750704374,no,1,good,0.55
+B5,144,GCPA,,Japanese cherry,Prunus serrulata,no,M,0.2419155135,no,1,good,0.76
+B4,238,Hoover/East College/UB,,Callery Pear,Pyrus calleryana,no,L,0.3545972132,no,1,good,1.114
+B5,174,Ubben,,Callery Pear,Pyrus calleryana,no,L,0.4074366543,no,1,good,1.28
+B5,181,Ubben,,Callery Pear,Pyrus calleryana,no,L,0.3262676333,no,1,good,1.025
+B5,182,Ubben,,Callery Pear,Pyrus calleryana,no,L,0.2960281942,no,1,good,0.93
+B5,183,Ubben,,Callery Pear,Pyrus calleryana,no,L,0.3199014356,no,1,good,1.005
+B5,184,Ubben,,Callery Pear,Pyrus calleryana,no,L,0.2785211504,no,1,good,0.875
+B5,199,Ubben,,Callery Pear,Pyrus calleryana,no,L,0.3087605896,no,1,good,0.97
+B5,201,Ubben,,Callery Pear,Pyrus calleryana,no,L,0.3374084794,no,1,good,1.06
+B5,274,Pulliam,,Callery Pear,Pyrus calleryana,no,L,0.2944366447,no,1,good,0.925
+B5,275,Pulliam,781,Callery Pear,Pyrus calleryana,no,L,0.3374084794,no,1,good,1.06
+B5,276,Pulliam,780,Callery Pear,Pyrus calleryana,no,L,0.2832957987,no,1,good,0.89
+B5,277,Pulliam,779,Callery Pear,Pyrus calleryana,no,L,0.3199014356,no,1,good,1.005
+B5,278,Pulliam,778,Callery Pear,Pyrus calleryana,no,L,0.39152116,no,1,good,1.23
+B5,279,Pulliam,,Callery Pear,Pyrus calleryana,no,L,0.5411268065,no,1,good,1.7
+B5,106,GCPA,,Callery Pear,Pyrus calleryana,no,M,0.2466901618,no,1,good,0.775
+B5,200,Ubben,,Callery Pear,Pyrus calleryana,no,M,0.2196338215,no,1,good,0.69
+B5,202,Ubben,,Callery Pear,Pyrus calleryana,no,M,0.2355493158,no,1,good,0.74
+B5,121,GCPA,,Sawtooth oak,Quercus acutissima,no,M,0.1432394488,no,1,good,0.45
+B5,171,GCPA,,Sawtooth oak,Quercus acutissima,no,M,0.1496056465,no,1,good,0.47
+B4,77,South Quad,,White oak,Quercus alba,yes,L,1.489690267,no,1,Virginia creeper,4.68
+B4,102,South Quad,,White Oak,Quercus alba,yes,L,1.214033906,no,1,good,3.814
+B4,236,Hoover/East College/UB,,White Oak,Quercus alba,yes,L,0.6117916012,no,1,good,1.922
+B4,261,Hoover/East College/UB,,White Oak,Quercus alba,yes,L,0.6251606165,no,1,good,1.964
+B4,252,Hoover/East College/UB,,White Oak,Quercus alba,yes,M,0.1336901522,no,1,good,0.42
+B5,124,GCPA,,White oak,Quercus alba,yes,M,0.1798450857,no,1,good,0.565
+B4,62,Julian,,White Oak,Quercus alba,yes,S,0.1177746579,no,1,good,0.37
+B4,299,Academic Quad,,Swamp White Oak,Quercus bicolor,yes,L,0.226636639,no,1,good,0.712
+B4,318,Academic Quad,,Swamp white oak,Quercus bicolor,yes,L,0.3081239698,no,1,good,0.968
+B5,107,GCPA,,Swamp White Oak,Quercus bicolor,yes,L,0.39152116,no,1,good,1.23
+B5,109,GCPA,,Swamp White Oak,Quercus bicolor,yes,L,0.3167183368,no,1,good,0.995
+B5,110,GCPA,,Swamp White Oak,Quercus bicolor,yes,L,0.3565070725,no,1,good,1.12
+B5,111,GCPA,,Swamp White Oak,Quercus bicolor,yes,L,0.2912535459,no,1,good,0.915
+B5,191,Ubben,,Swamp White Oak,Quercus bicolor,no,L,0.358098622,no,1,good,1.125
+B4,206,Hoover/East College/UB,,Swamp White Oak,Quercus bicolor,yes,M,0.178890156,no,1,good,0.562
+B4,266,Hoover/East College/UB,,Swamp White Oak,Quercus bicolor,yes,M,0.1715690287,no,1,good,0.539
+B5,169,GCPA,,Swamp White Oak,Quercus bicolor,yes,M,0.1273239545,no,1,good,0.4
+B4,221,Hoover/East College/UB,,Swamp White Oak,Quercus bicolor,yes,S,0.08817183847,no,1,good,0.277
+B4,120,South Quad,,White Swamp Oak,Quercus bicolor,yes,S,0.05729577951,no,1,good,0.18
+B4,203,Hoover/East College/UB,,White Swamp Oak,Quercus bicolor,yes,S,0.09772113506,no,1,good,0.307
+B4,234,Hoover/East College/UB,,Shingle Oak,Quercus imbricaria,yes,M,0.2043549469,no,1,good,0.642
+B4,224,Hoover/East College/UB,,Bur Oak,Quercus macrocarpa,yes,M,0.1457859279,no,1,good,0.458
+B4,225,Hoover/East College/UB,,Bur Oak,Quercus macrocarpa,yes,M,0.1305070533,no,1,good,0.41
+B4,253,Hoover/East College/UB,,Chinkapin Oak,Quercus muehlenbergii,yes,s,0.1104535305,no,1,good,0.347
+B5,133,GCPA,,Chinkapin oak,Quercus muehlenbergii,yes,S,0.1193662073,no,1,good,0.375
+B4,232,Hoover/East College/UB,,White Chinkapin Oak,Quercus muehlenbergii,yes,S,0.1130000096,no,1,good,0.355
+B4,239,Hoover/East College/UB,,Pin Oak,Quercus palustris,no,L,0.9040000768,no,1,good,2.84
+B4,351,Addministration,,Pin Oak,Quercus palustris,no,L,0.7639437268,no,1,good,2.4
+B5,51,Olin,,Pin oak,Quercus palustris,no,L,0.3705127075,no,1,good,1.164
+B4,107,South Quad,,Red Oak,Quercus rubra,yes,L,0.5729577951,no,1,good,1.8
+B4,150,Hoover/East College/UB,,Red Oak,Quercus rubra,yes,L,0.5856901906,no,1,good,1.84
+B4,185,Hoover/East College/UB,,Red Oak,Quercus rubra,yes,L,0.853070495,no,1,good,2.68
+B4,196,Hoover/East College/UB,,Red Oak,Quercus rubra,yes,L,0.4392676429,no,1,good,1.38
+B4,228,Hoover/East College/UB,,Red Oak,Quercus rubra,yes,L,0.5245746924,YES,2,good,1.648
+B4,274,academic/ Roy,,Red Oak,Quercus rubra,yes,L,1.03514375,no,1,good,3.252
+B4,277,academic/ Roy,,Red Oak,Quercus rubra,yes,L,0.5519493426,no,1,good,1.734
+B5,52,Olin,,Red Oak,Quercus rubra,yes,L,0.3453662265,no,1,good,1.085
+B5,94,GCPA,,Red Oak,Quercus rubra,yes,L,0.4742817304,no,1,good,1.49
+B5,95,GCPA,,Red Oak,Quercus rubra,yes,L,0.4774648293,no,1,good,1.5
+B4,51,Julian,,Red Oak,Quercus rubra,yes,M,0.1346450819,no,1,good,0.423
+B4,194,Hoover/East College/UB,,Red Oak,Quercus rubra,yes,M,0.1327352225,no,1,good,0.417
+B4,197,Hoover/East College/UB,,Red Oak,Quercus rubra,yes,M,0.1989436789,no,1,good,0.625
+B4,198,Hoover/East College/UB,,Red Oak,Quercus rubra,yes,M,0.1556535343,no,1,good,0.489
+B4,199,Hoover/East College/UB,,Red Oak,Quercus rubra,yes,M,0.1862112834,no,1,good,0.585
+B5,29,Olin,,Red Oak,Quercus rubra,yes,M,0.2514648101,no,1,good,0.79
+B5,92,GCPA,,Red Oak,Quercus rubra,yes,M,0.1878028328,no,1,good,0.59
+B5,180,Ubben,,Red Oak,Quercus rubra,yes,M,0.218042272,no,1,good,0.685
+B4,50,Julian,,Red Oak,Quercus rubra,yes,S,0.09390141642,no,1,good,0.295
+B4,365,CDI,,Red Oak,Quercus rubra,yes,S,0.04933803236,no,1,good,0.155
+B4,289,academic/ Roy,,Oak,Quercus sp.,,L,0.7333859778,no,1,good,2.304
+B5,176,Ubben,,Oak,Quercus sp.,,L,0.3039859413,no,1,good,0.955
+B4,254,Hoover/East College/UB,,Heritage Oak,Quercus x macdanielii 'Clemons',no,m,0.1320986028,no,1,good,0.415
+B4,106,South Quad,828,Black Locust,Robinia pseudoacacia,yes,L,0.8244226052,no,1,Fungi growing on trunk. Topped. Looks like it is dying.,2.59
+B4,70,South Quad,,Black Locust,Robinia pseudoacacia ,yes,L,1.072704316,no,1,Virginia creeper,3.37
+B4,71,South Quad,,Black Locust,Robinia pseudoacacia ,yes,L,0.7448451337,no,1,Virginia creeper,2.34
+B4,72,South Quad,,Black Locust,Robinia pseudoacacia ,yes,L,0.5764592039,no,1,Virginia creeper,1.811
+B4,75,South Quad,,Black locust,Robinia pseudoacacia ,yes,L,0.7684000652,yes,2,"Virginia creeper, Ivy",2.414
+B4,251,Hoover/East College/UB,,Purple Robe Black Locust,Robinia pseudoacacia ,yes,M,0.1356000115,no,1,good,0.426
+B4,61,Julian,,Japanese Lilac,Syringa reticulata,no,S,0.05825070917,no,1,good,0.183
+B5,78,Olin,,Bald cypress,Taxodium distichum,no,L,0.7639437268,no,1,good,2.4
+B5,79,Olin,,Bald cypress,Taxodium distichum,no,L,0.5411268065,no,1,good,1.7
+B5,80,Olin,266,Bald cypress,Taxodium distichum,no,L,0.6238873769,no,1,good,1.96
+B4,111,South Quad,,Hemlock,Taxus baccata,yes,S,0.04679155327,no,1,good,0.147
+B4,112,South Quad,,Hemlock,Taxus baccata,yes,S,0.04774648293,no,1,good,0.15
+B5,84,GCPA,706,American linden,Tilia americana,yes,L,0.7543944303,no,1,good,2.37
+B5,85,GCPA,707,American linden,Tilia americana,yes,L,0.5347606088,no,1,good,1.68
+B5,131,GCPA,,American linden,Tilia americana,yes,M,0.1655211408,no,1,good,0.52
+B4,230,Hoover/East College/UB,,Linden,Tilia sp.,no,M,0.1687042397,no,1,good,0.53
+B4,157,GCPA,,Eastern Hemlock,Tsuga canadensis,yes,L,0.3660563691,no,1,good,1.15
+B5,55,Olin,,Eastern Hemlock,Tsuga canadensis,yes,L,0.321492985,no,1,good,1.01
+B5,260,Studabaker,,Eastern Hemlock,Tsuga canadensis,yes,L,0.3978873577,no,1,good,1.25
+B5,54,Olin,,Eastern Hemlock,Tsuga canadensis,yes,M,0.1496056465,no,1,good,0.47
+B5,61,Olin,,Eastern Hemlock,Tsuga canadensis,yes,M,0.1973521294,no,1,good,0.62
+B5,62,Olin,241,Eastern Hemlock,Tsuga canadensis,yes,M,0.2450986124,no,1,good,0.77
+B5,81,Olin,267,Eastern Hemlock,Tsuga canadensis,yes,M,0.2450986124,no,1,good,0.77
+B5,140,GCPA,,Eastern Hemlock,Tsuga canadensis,yes,M,0.1559718442,no,1,good,0.49
+B5,56,Olin,,Eastern Hemlock,Tsuga canadensis,yes,S,0.09549296586,yes,3,good,0.3
+B5,210,Ubben,,Princeton Elm,Ulmus americana,yes,L,0.2944366447,no,1,good,0.925
+B5,50,Olin,,American elm,Ulmus americana,yes,M,0.1766619868,no,1,good,0.555
+B4,220,Hoover/East College/UB,,Princeton Elm,Ulmus americana,yes,M,0.2199521314,no,1,good,0.691
+B4,240,Hoover/East College/UB,,Princeton Elm,Ulmus americana,yes,M,0.2110394545,no,1,good,0.663
+B4,248,Hoover/East College/UB,,Princeton Elm,Ulmus americana,yes,M,0.1814366351,no,1,good,0.57
+B4,270,Hoover/East College/UB,,Princeton Elm,Ulmus americana,yes,M,0.2444619926,no,1,good,0.768
+B4,271,Hoover/East College/UB,,Princeton Elm,Ulmus americana,yes,M,0.1830281846,no,1,good,0.575
+B4,272,Hoover/East College/UB,,Princeton Elm,Ulmus americana,yes,M,0.204036637,no,1,good,0.641
+B4,273,Hoover/East College/UB,,Princeton Elm,Ulmus americana,yes,M,0.1486507168,no,1,good,0.467
+B5,132,GCPA,,Princeton Elm,Ulmus americana,yes,M,0.2244084698,no,1,good,0.705
+B5,137,GCPA,,Princeton Elm,Ulmus americana,yes,M,0.1718873385,no,1,good,0.54
+B4,124,South Quad,,Princeton Elm,Ulmus americana,yes,S,0.06047887837,no,1,good,0.19
+B4,366,CDI,,Princeton Elm,Ulmus americana,yes,S,0.05252113122,no,1,good,0.165
+B5,225,Ubben,,Princeton Elm,Ulmus americana 'Princeton',yes,L,0.2641972055,no,1,good,0.83
+B5,237,Ubben,,Princeton Elm,Ulmus americana 'Princeton',yes,L,0.2594225572,no,1,good,0.815
+B5,242,Studabaker,,Princeton Elm,Ulmus americana 'Princeton',yes,L,0.2832957987,no,1,good,0.89
+B5,243,Studabaker,,Princeton Elm,Ulmus americana 'Princeton',yes,L,0.310352139,no,1,good,0.975
+B5,244,Studabaker,,Princeton Elm,Ulmus americana 'Princeton',yes,L,0.276929601,no,1,good,0.87
+B5,246,Studabaker,,Princeton Elm,Ulmus americana 'Princeton',yes,L,0.2546479089,no,1,good,0.8
+B5,249,Studabaker,,Princeton Elm,Ulmus americana 'Princeton',yes,L,0.3437746771,no,1,good,1.08
+B4,159,Hoover/East College/UB,,Princeton Elm,Ulmus americana 'Princeton',yes,M,0.1403746598,no,1,good,0.441
+B4,160,Hoover/East College/UB,,Princeton Elm,Ulmus americana 'Princeton',yes,M,0.1403746598,no,1,good,0.441
+B4,187,Hoover/East College/UB,,Princeton Elm,Ulmus americana 'Princeton',yes,M,0.2285464983,no,1,good,0.718
+B4,208,Hoover/East College/UB,,Princeton Elm,Ulmus americana 'Princeton',yes,M,0.2021267777,no,1,good,0.635
+B5,221,Ubben,,Princeton Elm,Ulmus americana 'Princeton',yes,M,0.2244084698,no,1,good,0.705
+B5,222,Ubben,,Princeton Elm,Ulmus americana 'Princeton',yes,M,0.2037183272,no,1,good,0.64
+B5,224,Ubben,,Princeton Elm,Ulmus americana 'Princeton',yes,M,0.2132676237,no,1,good,0.67
+B5,238,Ubben,,Princeton Elm,Ulmus americana 'Princeton',yes,M,0.2371408652,no,1,good,0.745
+B5,239,Ubben,,Princeton Elm,Ulmus americana 'Princeton',yes,M,0.2132676237,no,1,good,0.67
+B5,247,Studabaker,,Princeton Elm,Ulmus americana 'Princeton',yes,M,0.2244084698,no,1,good,0.705
+B5,248,Studabaker,,Princeton Elm,Ulmus americana 'Princeton',yes,M,0.2498732607,no,1,good,0.785
+B4,161,Hoover/East College/UB,,Princeton Elm,Ulmus americana 'Princeton',yes,S,0.1190478974,no,1,good,0.374
+B4,162,Hoover/East College/UB,,Princeton Elm,Ulmus americana 'Princeton',yes,S,0.125732405,no,1,good,0.395
+B4,163,Hoover/East College/UB,,Princeton Elm,Ulmus americana 'Princeton',yes,S,0.1196845172,no,1,good,0.376
+B4,164,Hoover/East College/UB,,Princeton Elm,Ulmus americana 'Princeton',yes,S,0.1260507149,no,1,good,0.396
+B4,258,Hoover/East College/UB,,oak,,,L,0.945380362,no,1,good,2.97
+B4,216,Hoover/East College/UB,,Maple,,,M,0.1298704336,no,1,good,0.408
+B4,267,Hoover/East College/UB,,Oak,,,M,0.1725239583,no,1,good,0.542
+B4,263,Hoover/East College/UB,,,,,M,0.1289155039,no,1,good,0.405
