@@ -30,13 +30,7 @@ type RawTreeRow = {
   Waypoint: string;
 };
 
-const ROOT_TREES_CSV_PATH = path.join(
-  process.cwd(),
-  "public",
-  "data",
-  "trees.csv",
-);
-
+const ROOT_TREES_CSV_PATH = path.join(process.cwd(), "public", "data", "trees.csv");
 const LEGACY_TREES_CSV_PATH = path.join(
   process.cwd(),
   "campus-canopy-map",
@@ -45,9 +39,34 @@ const LEGACY_TREES_CSV_PATH = path.join(
   "trees.csv",
 );
 
-const TREES_CSV_PATH = fs.existsSync(LEGACY_TREES_CSV_PATH)
-  ? LEGACY_TREES_CSV_PATH
-  : ROOT_TREES_CSV_PATH;
+function readBestTreesCsv(): string {
+  const candidates: string[] = [];
+
+  if (fs.existsSync(ROOT_TREES_CSV_PATH)) {
+    candidates.push(ROOT_TREES_CSV_PATH);
+  }
+  if (fs.existsSync(LEGACY_TREES_CSV_PATH)) {
+    candidates.push(LEGACY_TREES_CSV_PATH);
+  }
+
+  if (candidates.length === 0) {
+    throw new Error("trees.csv not found in expected locations");
+  }
+
+  if (candidates.length === 1) {
+    return fs.readFileSync(candidates[0], "utf8");
+  }
+
+  // If both files exist, pick the one with more lines (the full dataset).
+  const [firstPath, secondPath] = candidates;
+  const firstCsv = fs.readFileSync(firstPath, "utf8");
+  const secondCsv = fs.readFileSync(secondPath, "utf8");
+
+  const firstLines = firstCsv.split("\n").length;
+  const secondLines = secondCsv.split("\n").length;
+
+  return firstLines >= secondLines ? firstCsv : secondCsv;
+}
 
 function normalizeSize(raw: string): "S" | "M" | "L" {
   const val = raw.trim().toUpperCase();
@@ -67,7 +86,7 @@ let cachedTrees: Tree[] | null = null;
 export function getTrees(): Tree[] {
   if (cachedTrees) return cachedTrees;
 
-  const csv = fs.readFileSync(TREES_CSV_PATH, "utf8");
+  const csv = readBestTreesCsv();
 
   const result = Papa.parse<RawTreeRow>(csv, {
     header: true,
