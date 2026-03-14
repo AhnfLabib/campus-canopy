@@ -15,7 +15,7 @@ export const ZONES: Zone[] = [
   { name: "Studabaker", lat: 39.6395, lng: -86.861 },
   { name: "Pulliam", lat: 39.63765, lng: -86.86036 },
   { name: "academic/ Roy", lat: 39.64085, lng: -86.86376 },
-  { name: "Addministration", lat: 39.63943, lng: -86.86349 },
+  { name: "Administration", lat: 39.63943, lng: -86.86349 },
   { name: "Peeler", lat: 39.63878, lng: -86.86504 },
   { name: "CDI", lat: 39.63922, lng: -86.86509 },
 ];

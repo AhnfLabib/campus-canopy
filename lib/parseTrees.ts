@@ -81,6 +81,12 @@ function normalizeNative(raw: string): boolean {
   return val === "yes" || val === "y" || val === "native";
 }
 
+function normalizeLocation(raw: string): string {
+  const loc = raw?.trim() ?? "";
+  if (loc === "Addministration") return "Administration";
+  return loc;
+}
+
 let cachedTrees: Tree[] | null = null;
 
 export function getTrees(): Tree[] {
@@ -112,7 +118,7 @@ export function getTrees(): Tree[] {
       size: normalizeSize(row.Size ?? ""),
       dbh: Number.isNaN(dbh) ? 0 : dbh,
       condition: row.Condition?.trim() ?? "",
-      location: row.Location?.trim() ?? "",
+      location: normalizeLocation(row.Location ?? ""),
       waypoint: Number.isNaN(waypoint) ? index : waypoint,
     };
   });

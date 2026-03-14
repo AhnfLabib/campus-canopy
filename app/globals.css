@@ -39,6 +39,9 @@ body {
   transform: translate(-50%, -50%) scale(1);
   transition: transform 150ms ease-out, box-shadow 150ms ease-out;
   cursor: pointer;
+  opacity: 0.88;
+  border: 1.5px solid rgba(0, 0, 0, 0.35);
+  box-sizing: border-box;
 }
 
 .tree-marker:hover {

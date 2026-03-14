@@ -40,7 +40,7 @@ Supplementary species/size/condition data keyed by `GPS_Unit` + `New_WP` (waypoi
 
 ### Zone Names (13 total, exact strings from the data):
 ```
-Academic Quad, Addministration, CDI, GCPA, Hoover/East College,
+Academic Quad, Administration, CDI, GCPA, Hoover/East College,
 Julian, Olin, Peeler, Pulliam, South Quad, Studabaker, Ubben, academic/ Roy
 ```
 
@@ -90,7 +90,7 @@ export const ZONES = [
   { name: "Studabaker",          lat: 39.63950, lng: -86.86100 },
   { name: "Pulliam",             lat: 39.63765, lng: -86.86036 },
   { name: "academic/ Roy",       lat: 39.64085, lng: -86.86376 },
-  { name: "Addministration",     lat: 39.63943, lng: -86.86349 },
+  { name: "Administration",      lat: 39.63943, lng: -86.86349 },
   { name: "Peeler",              lat: 39.63878, lng: -86.86504 },
   { name: "CDI",                 lat: 39.63922, lng: -86.86509 },
 ];
