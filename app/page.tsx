@@ -15,10 +15,13 @@ export default function Home() {
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h1 className="heading-font text-2xl font-semibold text-[color:var(--cream)]">
-              DePauw Campus Canopy Survey
+              DePauw Tree Map — Campus Canopy Survey 2021
             </h1>
             <p className="mt-1 text-xs text-[color:var(--sage)]">
               2021 GPS-located trees across 13 campus zones.
+            </p>
+            <p className="mt-0.5 text-[11px] text-[color:var(--sage)]/90">
+              Map by Ahnaf Labib
             </p>
           </div>
           <div className="grid grid-cols-2 gap-3 text-xs sm:grid-cols-4">

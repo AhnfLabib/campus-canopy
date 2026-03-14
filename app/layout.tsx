@@ -26,8 +26,8 @@ const dmMono = DM_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "DePauw Campus Canopy Survey",
-  description: "Interactive map of the 2021 DePauw Campus Canopy Survey trees.",
+  title: "DePauw Tree Map — Campus Canopy Survey 2021",
+  description: "Interactive map of 658 trees across 13 zones. Explore species, size, and native status from the 2021 DePauw Campus Canopy Survey.",
 };
 
 export default function RootLayout({

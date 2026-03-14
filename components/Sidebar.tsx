@@ -2,6 +2,7 @@
 
 import type { ViewMode } from "./MapView";
 import type { OriginFilter, SizeFilter, ZoneStats } from "@/lib/treeUtils";
+import { AboutMission } from "./AboutMission";
 import { FilterControls } from "./FilterControls";
 import { ZoneList } from "./ZoneList";
 import { Legend } from "./Legend";
@@ -31,6 +32,7 @@ export function Sidebar({
 }: Props) {
   return (
     <aside className="flex h-full w-[300px] flex-col border-l border-[color:var(--bark2)] bg-[color:var(--bark)] px-4 py-4 overflow-y-hidden">
+      <AboutMission />
       <FilterControls
         viewMode={viewMode}
         onViewModeChange={onViewModeChange}
