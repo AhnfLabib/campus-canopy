@@ -13,15 +13,38 @@ function sizeLabel(size: Tree["size"]): string {
   return "Large";
 }
 
+function speciesWikiUrl(scientificName: string | undefined): string | null {
+  const name = scientificName?.trim();
+  if (!name || name === "Scientific name unavailable") return null;
+  const slug = name.replace(/\s+/g, "_");
+  return `https://en.wikipedia.org/wiki/${encodeURIComponent(slug)}`;
+}
+
 export function TreePopup({ tree }: Props) {
+  const wikiUrl = speciesWikiUrl(tree.scientificName);
+  const displaySpecies = tree.species || "Unknown species";
+  const displayScientific = tree.scientificName || "Scientific name unavailable";
+
   return (
     <Popup>
       <div className="w-60 rounded-lg bg-[color:var(--bark2)] p-3 text-sm text-[color:var(--cream)] shadow-lg">
         <h3 className="heading-font text-base font-semibold text-[color:var(--sun)]">
-          {tree.species || "Unknown species"}
+          {displaySpecies}
         </h3>
         <p className="mt-0.5 text-xs italic text-[color:var(--sage)]">
-          {tree.scientificName || "Scientific name unavailable"}
+          {wikiUrl ? (
+            <a
+              href={wikiUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-[color:var(--sage)]/40 underline-offset-1 hover:decoration-[color:var(--sage)]"
+              aria-label={`Open Wikipedia for ${displayScientific}`}
+            >
+              {displayScientific}
+            </a>
+          ) : (
+            displayScientific
+          )}
         </p>
 
         <div className="mt-2 space-y-1 text-xs">
